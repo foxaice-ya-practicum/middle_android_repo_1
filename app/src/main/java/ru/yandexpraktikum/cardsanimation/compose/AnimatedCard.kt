@@ -99,7 +99,7 @@ fun AnimatedCard(
                 rotationZ = animatedRotation
                 transformOrigin = TransformOrigin(0.5f, 1.0f)
             }
-            .let { modifier -> if (shouldBringToFront) modifier.zIndex(Z_INDEX) else modifier },
+            .then(if (shouldBringToFront) Modifier.zIndex(Z_INDEX) else Modifier),
         shape = RoundedCornerShape(16.dp),
         elevation = CardDefaults.cardElevation(
             defaultElevation = (4 + cardIndex).dp
