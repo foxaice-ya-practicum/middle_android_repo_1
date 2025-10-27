@@ -1,8 +1,5 @@
 package ru.yandexpraktikum.cardsanimation.model
 
-import androidx.compose.runtime.Immutable
-
-@Immutable
 enum class AnimationStep {
     MOVE_TO_RIGHT,
     MOVE_TO_CENTER,
